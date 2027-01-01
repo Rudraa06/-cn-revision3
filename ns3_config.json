@@ -1,0 +1,74 @@
+{
+  "ns3_version": "3.44",
+  "wifi_standard": "802.11g",
+  "tx_rate": "ErpOfdmRate6Mbps",
+  "propagation": "YansWifiPropagationLossModel (log-distance)",
+  "routing": "OLSR",
+  "area_m": 150,
+  "node_speed_ms": "1-5 m/s",
+  "generation_s": 100,
+  "drain_s": 40,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "seeds_sweep": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "node_counts": [
+    10,
+    25,
+    50,
+    100,
+    150
+  ],
+  "metrics": [
+    "packet_delivery_ratio",
+    "end_to_end_delay_s",
+    "energy_per_record_nJ",
+    "phy_bytes_per_record",
+    "commit_latency_s",
+    "normalized_routing_load",
+    "blockchain_communication_overhead_bytes"
+  ],
+  "schemes": [
+    "proposed_adaptive",
+    "per_record_arq",
+    "fixed_batching"
+  ],
+  "loss_rates": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6
+  ],
+  "record_size_bytes": 160,
+  "batch_overhead_bytes": {
+    "header": 40,
+    "per_record": 56,
+    "signature": 64,
+    "ack": 24
+  },
+  "radio": {
+    "electronics_nJ_per_bit": 50,
+    "amp_pJ_per_bit_per_m2": 100,
+    "distance_m": 100,
+    "budget_J": 1.0
+  },
+  "validation": {
+    "section": "VII-I",
+    "claim": "proposed scheme matches ARQ delivery (100%) at about half the PHY bytes and energy per record, with higher delay"
+  }
+}

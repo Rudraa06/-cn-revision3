@@ -1,0 +1,435 @@
+{
+  "ledger_20pct": {
+    "retention": {
+      "baseline_mean": 0.7978055555555555,
+      "baseline_ci": 0.00462278574921777,
+      "improved_mean": 1.0,
+      "improved_ci": 0.0
+    },
+    "lat_p95": {
+      "baseline_mean": 0.8000000000000002,
+      "baseline_ci": 4.9921715471057503e-17,
+      "improved_mean": 3.500749999999999,
+      "improved_ci": 0.13823188928676833
+    },
+    "bytes_per_rec": {
+      "baseline_mean": 1875.830221971825,
+      "baseline_ci": 10.05897041168054,
+      "improved_mean": 447.2206666666666,
+      "improved_ci": 2.5176310645050086
+    },
+    "rounds_per_100": {
+      "baseline_mean": 110.41909287638983,
+      "baseline_ci": 0.7947060618932762,
+      "improved_mean": 11.283333333333333,
+      "improved_ci": 0.09541890133324694
+    },
+    "swaps": {
+      "baseline_mean": 32.9,
+      "baseline_ci": 1.2868301323304812,
+      "improved_mean": 0.1,
+      "improved_ci": 0.1348964515158903
+    }
+  },
+  "validator_spurious_swaps": {
+    "0.1": {
+      "mean_swaps": 0.0,
+      "ci": 0.0,
+      "n": 20
+    },
+    "0.3": {
+      "mean_swaps": 1.55,
+      "ci": 0.30079858622288136,
+      "n": 20
+    },
+    "0.5": {
+      "mean_swaps": 6.65,
+      "ci": 0.5180796524819223,
+      "n": 20
+    }
+  },
+  "crash_recovery": {
+    "static_poa": {
+      "post_crash_retention": 0.0,
+      "first_swap_s": null,
+      "post_crash_swaps": 0.0
+    },
+    "poa2": {
+      "post_crash_retention": 1.0,
+      "first_swap_s": 3.150000000000003,
+      "post_crash_swaps": 1.95
+    },
+    "baseline_static": {
+      "post_crash_retention": 0.0,
+      "first_swap_s": null,
+      "post_crash_swaps": 0.0
+    },
+    "baseline_poa2": {
+      "post_crash_retention": 0.796625,
+      "first_swap_s": 0.8789473684210543,
+      "post_crash_swaps": 1.65
+    }
+  },
+  "blackout": {
+    "baseline": {
+      "recovery_s": NaN,
+      "recovery_unrecovered": 20,
+      "window_retention": 0.8005833333333333
+    },
+    "retx_only": {
+      "recovery_s": 4.990000000000007,
+      "recovery_unrecovered": 0,
+      "window_retention": 1.0
+    },
+    "batch_only": {
+      "recovery_s": NaN,
+      "recovery_unrecovered": 20,
+      "window_retention": 0.006333333333333334
+    },
+    "improved": {
+      "recovery_s": 5.410000000000006,
+      "recovery_unrecovered": 0,
+      "window_retention": 1.0
+    }
+  },
+  "detection_paired": {},
+  "ablation_components": {
+    "retention": {
+      "0.0": {
+        "baseline": {
+          "mean": 1.0,
+          "ci": 0.0
+        },
+        "retx_only": {
+          "mean": 1.0,
+          "ci": 0.0
+        },
+        "batch_only": {
+          "mean": 1.0,
+          "ci": 0.0
+        },
+        "improved": {
+          "mean": 1.0,
+          "ci": 0.0
+        }
+      },
+      "0.2": {
+        "baseline": {
+          "mean": 0.7978055555555555,
+          "ci": 0.00462278574921777
+        },
+        "retx_only": {
+          "mean": 1.0,
+          "ci": 0.0
+        },
+        "batch_only": {
+          "mean": 0.7981666666666667,
+          "ci": 0.0055224574531894
+        },
+        "improved": {
+          "mean": 1.0,
+          "ci": 0.0
+        }
+      },
+      "0.5": {
+        "baseline": {
+          "mean": 0.4975555555555557,
+          "ci": 0.004043808317045116
+        },
+        "retx_only": {
+          "mean": 1.0,
+          "ci": 0.0
+        },
+        "batch_only": {
+          "mean": 0.5027222222222223,
+          "ci": 0.004277414551299036
+        },
+        "improved": {
+          "mean": 1.0,
+          "ci": 0.0
+        }
+      }
+    },
+    "lat_p95": {
+      "0.0": {
+        "baseline": {
+          "mean": 0.20000000000000004,
+          "ci": 1.2480428867764376e-17
+        },
+        "retx_only": {
+          "mean": 1.2,
+          "ci": 9.984343094211501e-17
+        },
+        "batch_only": {
+          "mean": 1.925,
+          "ci": 0.034465390725983876
+        },
+        "improved": {
+          "mean": 1.925,
+          "ci": 0.034465390725983876
+        }
+      },
+      "0.2": {
+        "baseline": {
+          "mean": 0.8000000000000002,
+          "ci": 4.9921715471057503e-17
+        },
+        "retx_only": {
+          "mean": 3.170749999999999,
+          "ci": 0.1766580999230463
+        },
+        "batch_only": {
+          "mean": 1.9650000000000003,
+          "ci": 0.021447168872174655
+        },
+        "improved": {
+          "mean": 3.500749999999999,
+          "ci": 0.13823188928676833
+        }
+      },
+      "0.5": {
+        "baseline": {
+          "mean": 5.592499999999993,
+          "ci": 0.3858103366872588
+        },
+        "retx_only": {
+          "mean": 13.088249999999997,
+          "ci": 0.43976167044745584
+        },
+        "batch_only": {
+          "mean": 6.317499999999999,
+          "ci": 0.3110798325358399
+        },
+        "improved": {
+          "mean": 13.366249999999999,
+          "ci": 0.40748186575730283
+        }
+      }
+    },
+    "bytes_per_rec": {
+      "0.0": {
+        "baseline": {
+          "mean": 1768.5333333333333,
+          "ci": 0.0
+        },
+        "retx_only": {
+          "mean": 1255.2888888888888,
+          "ci": 0.03353614031086915
+        },
+        "batch_only": {
+          "mean": 379.11555555555555,
+          "ci": 0.06401021231063063
+        },
+        "improved": {
+          "mean": 392.3822222222222,
+          "ci": 0.06799484871364934
+        }
+      },
+      "0.2": {
+        "baseline": {
+          "mean": 1875.830221971825,
+          "ci": 10.05897041168054
+        },
+        "retx_only": {
+          "mean": 1314.4517777777778,
+          "ci": 7.995922579735513
+        },
+        "batch_only": {
+          "mean": 451.60490267293187,
+          "ci": 3.2591940866247144
+        },
+        "improved": {
+          "mean": 447.2206666666666,
+          "ci": 2.5176310645050086
+        }
+      },
+      "0.5": {
+        "baseline": {
+          "mean": 5249.792909489105,
+          "ci": 215.19783145334455
+        },
+        "retx_only": {
+          "mean": 3490.6271111111105,
+          "ci": 90.02967598103059
+        },
+        "batch_only": {
+          "mean": 1309.033605069918,
+          "ci": 37.39574813413487
+        },
+        "improved": {
+          "mean": 1136.3755555555554,
+          "ci": 29.166409224924188
+        }
+      }
+    },
+    "rounds_per_100": {
+      "0.0": {
+        "baseline": {
+          "mean": 100.0,
+          "ci": 0.0
+        },
+        "retx_only": {
+          "mean": 100.0,
+          "ci": 0.0
+        },
+        "batch_only": {
+          "mean": 10.113888888888889,
+          "ci": 0.0054444444444444245
+        },
+        "improved": {
+          "mean": 10.113888888888889,
+          "ci": 0.0054444444444444245
+        }
+      },
+      "0.2": {
+        "baseline": {
+          "mean": 110.41909287638983,
+          "ci": 0.7947060618932762
+        },
+        "retx_only": {
+          "mean": 111.72222222222221,
+          "ci": 0.9053955084054017
+        },
+        "batch_only": {
+          "mean": 14.066028130060726,
+          "ci": 0.14920873535463966
+        },
+        "improved": {
+          "mean": 11.283333333333333,
+          "ci": 0.09541890133324694
+        }
+      },
+      "0.5": {
+        "baseline": {
+          "mean": 361.10215206068494,
+          "ci": 16.492762129623234
+        },
+        "retx_only": {
+          "mean": 364.8,
+          "ci": 10.554575371418556
+        },
+        "batch_only": {
+          "mean": 69.15161958727268,
+          "ci": 2.467770160894447
+        },
+        "improved": {
+          "mean": 37.25277777777778,
+          "ci": 1.2561275359670627
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "note": "Sensitivity sweeps (batch size, buffer capacity, packet loss, network density, validator reliability threshold rho, hysteresis H) documented in Appendix A; reported in sections VII-F/G/H.",
+    "validator_params": {
+      "alpha": 0.1,
+      "rho": 0.5,
+      "z": 3,
+      "H": 8,
+      "c": 20.0,
+      "dR_baseline": 0.35
+    },
+    "buffer": {
+      "ttl_normal_s": 600,
+      "ttl_alert_s": 60,
+      "eviction": "priority (NORMAL before ALERT)"
+    },
+    "batch": {
+      "closed_form": true,
+      "deadlines": {
+        "alert_s": 5,
+        "normal_s": 30
+      }
+    }
+  },
+  "scalability": {
+    "node_counts": [
+      10,
+      25,
+      50,
+      100,
+      150
+    ],
+    "seeds": "0-9 (0-5 for N >= 100)",
+    "note": "150-node discrete-time study reported in section VII-H."
+  },
+  "ns3_config": {
+    "version": "3.44",
+    "wifi": "802.11g",
+    "rate": "ErpOfdmRate6Mbps",
+    "propagation": "Yans log-distance",
+    "routing": "OLSR",
+    "area_m": 150,
+    "speed_ms": "1-5",
+    "generation_s": 100,
+    "drain_s": 40,
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "metrics": [
+      "PDR",
+      "end-to-end delay",
+      "energy per record",
+      "PHY bytes per record",
+      "commit latency",
+      "normalized routing load",
+      "blockchain communication overhead"
+    ]
+  },
+  "reproducibility": {
+    "ledger_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "detection_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "ns3_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "scalability_seeds": "0-9 (0-5 for N >= 100)",
+    "packages": "numpy, scipy, scikit-learn, matplotlib",
+    "evidence_status": "Ledger/detection: simulated (discrete-time). NS-3: simulated. Inference latency & model size: measured on development PC. No physical sensors, radios, or live blockchain."
+  }
+}
